@@ -5,15 +5,15 @@
 #### Objective: A dedicated and detail-oriented IT professional with expertise in network security, endpoint management, and technical troubleshooting. Seeking to leverage hands-on experience and problem-solving skills to contribute innovative solutions and showcase technical projects that demonstrate proficiency in cybersecurity and system management.
 
 ## Certifications
-- CompTIA Security+
-- CompTIA Network+
 - CompTIA A+
+- CompTIA Network+
+- CompTIA Security+
 - CompTIA Data+
 - LPI Linux Essentials
 - ITIL 4 Foundation
 - Google IT Support Professional Certificate
   
-![Me](images/SECBADGEsmall.png) ![Me](images/ITBADGESMALL.png) <img src="https://images.credly.com/size/680x680/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob" alt="CompTIA Network+" width="135"> <img src="https://images.credly.com/size/680x680/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob" alt="CompTIA A+" width="135"> <img src="https://images.credly.com/size/680x680/images/eef81318-aaa6-4e40-83bd-d40a6ee27b28/blob" alt="CompTIA Data+" width="135"> <img src="https://images.credly.com/size/680x680/images/1d36cb36-20fc-4961-8d70-6307c015d1aa/blob" alt="LPI Linux Essentials" width="135"> <img src="https://images.credly.com/size/680x680/images/8b943c4b-c186-4e9f-84aa-004322b76eed/image.png" alt="ITIL 4 Foundation" width="135">
+ <img src="https://images.credly.com/size/680x680/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob" alt="CompTIA A+" width="135"> <img src="https://images.credly.com/size/680x680/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob" alt="CompTIA Network+" width="135"> <img src="https://images.credly.com/size/680x680/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+" width="135"> <img src="https://images.credly.com/size/680x680/images/eef81318-aaa6-4e40-83bd-d40a6ee27b28/blob" alt="CompTIA Data+" width="135"> <img src="https://images.credly.com/size/680x680/images/1d36cb36-20fc-4961-8d70-6307c015d1aa/blob" alt="LPI Linux Essentials" width="135"> <img src="https://images.credly.com/size/680x680/images/8b943c4b-c186-4e9f-84aa-004322b76eed/image.png" alt="ITIL 4 Foundation" width="135"> ![Me](images/ITBADGESMALL.png) 
   
 ## Skills
 - **Troubleshooting and Repair:** mechanical, electrical and software fault diagnosis; error codes, service manuals and wiring diagrams
